@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hola, soy Jeremy 👋
 
-<!--
-**JeremySNL/JeremySNL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de término de **Ingeniería en Sistemas y Cómputo** (UCNE) en San Francisco de Macorís, RD.
+Me enfoco en **desarrollo web** y construyo software para negocios reales.
 
-Here are some ideas to get you started:
+### 🔨 En qué estoy trabajando
+- **Sistema POS** para dos tiendas de tecnología: ventas, facturación, inventario, compras y reportes.
+  Hecho con React + PostgreSQL (Supabase). *(Repositorio privado, demo disponible en entrevista.)*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧰 Tecnologías
+**Web:** HTML, CSS, JavaScript, TypeScript, React, React Native (Expo), Astro
+**Backend y datos:** Supabase, PostgreSQL, SQL
+**Otros:** C#, Python, Java, Git
+
+### 📫 Contacto
+[LinkedIn](https://www.linkedin.com/in/jeremy-sanchez-cabrera-0a9b41453/) · jeremysanchezcabrera@gmail.com
