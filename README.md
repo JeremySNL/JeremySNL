@@ -5,6 +5,8 @@ Hago desarrollo web con **React, TypeScript y Supabase**, enfocado en software p
 
 🔨 **Ahora mismo:** desarrollo un **sistema POS** (ventas, facturación, inventario y reportes) para dos tiendas de tecnología. *Repo privado; demo disponible en entrevista.*
 
+🌐 **También:** migré el sitio de la **Fundación Rosario Gatón** de WordPress a Astro → https://fundacionrosariogaton.org
+
 📫 [LinkedIn](https://www.linkedin.com/in/jeremysanchezcabrera/) · jeremysanchezcabrera@gmail.com
 
 
