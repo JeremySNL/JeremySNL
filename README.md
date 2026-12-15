@@ -13,9 +13,10 @@ Sales, invoicing, inventory and reporting for two tech stores.
 Migrated the foundation's website from WordPress to Astro: 5 languages, Tailwind CSS and Cloudflare.
 [View code](https://github.com/JeremySNL/FRG_Site)
 
-### 💰 [CrediTrack](https://github.com/JeremySNL/CrediTrack)
-REST API for managing informal loans: clients, installments and payments.
-Node.js, Express, Prisma, PostgreSQL, JWT, tested with Jest and Supertest.
+### 💰 [CrediTrack](https://github.com/JeremySNL/CrediTrack) · in progress
+REST API for managing informal loans. JWT authentication is implemented;
+loans, installments and payments are next.
+Node.js, Express, Prisma, PostgreSQL, Jest and Supertest.
 
 ### 🛒 [AdventureWorks Dominicana](https://github.com/enelramon/AdventureWorksDominicana) · team project
 .NET and Blazor application. I worked on the storefront home page, checkout,
