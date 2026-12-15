@@ -1,6 +1,6 @@
 # Hi, I'm Jeremy 👋
 
-**Computer Systems Engineering** student at UCNE, based in San Francisco de Macorís, Dominican Republic.
+**Computer Systems Engineering** student at UCNE, based in Castillo, Dominican Republic.
 I build web software for real businesses with **React, TypeScript and Supabase**.
 
 ## Projects
